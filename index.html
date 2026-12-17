@@ -326,7 +326,7 @@ document.getElementById("close").onclick=document.getElementById("ov").onclick=f
 document.getElementById("co").onclick=function(){
 if(!cart.length){toast("Add a piece to your cart first");return}
 var t=0,m="Hello TFM, I would like to order:\n";cart.forEach(function(i){var p=find(i.id);t+=p.price*i.q;m+="- "+p.name+", size "+i.s+", qty "+i.q+" (GH¢"+p.price*i.q+")\n"});
-m+="Total: GH¢"+t+"\nI will send my payment screenshot now.";
+m+="Total: GH¢"+t+"\n.";
 window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank")};
 tabs();grid();renderCart();
 (function(){
